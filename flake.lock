@@ -931,16 +931,16 @@
         "wild": "wild_2"
       },
       "locked": {
-        "lastModified": 1796228267,
-        "narHash": "sha256-ExvA4bd+FFqecjKcQR3OQHqwgndoI0o/KFVMJCaH4zo=",
+        "lastModified": 1796572727,
+        "narHash": "sha256-Kk5b7bYX0n3Rolnrj5YZefbbYy4DXC2pE3mf7HVpnYU=",
         "owner": "fedibtc",
         "repo": "fedimint",
-        "rev": "420bf77791f8cc3c1069742b41fe90a181af6787",
+        "rev": "e025b194424451cb07c7ccfeeb23b3b39d453ada",
         "type": "github"
       },
       "original": {
         "owner": "fedibtc",
-        "ref": "v0.13.1-fedi3",
+        "ref": "v0.13.1-fedi3.2",
         "repo": "fedimint",
         "type": "github"
       }
@@ -1950,11 +1950,11 @@
         "stability-pool": "stability-pool"
       },
       "locked": {
-        "lastModified": 1796424230,
-        "narHash": "sha256-4qlil3a9W3g6ZtZPJwNex2h99GJnoTgLmyq8R7BAgfY=",
+        "lastModified": 1796574977,
+        "narHash": "sha256-284nkOLDw5gouI88SALSRHcfsXtDkGVE21N68LPYneM=",
         "owner": "fedibtc",
         "repo": "manifold",
-        "rev": "027a6231447c03d1ed43371ce3427f956716cf06",
+        "rev": "1893bb13a9f0b0f7087d81ef08cd1e1a930cbb63",
         "type": "github"
       },
       "original": {
