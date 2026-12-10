@@ -940,7 +940,7 @@
       },
       "original": {
         "owner": "fedibtc",
-        "ref": "roboman/fedimintd-guardian-library-metrics-fedi3.3",
+        "ref": "fedi/fedimintd-guardian-library-metrics-fedi3.3",
         "repo": "fedimint",
         "type": "github"
       }
@@ -1950,11 +1950,11 @@
         "stability-pool": "stability-pool"
       },
       "locked": {
-        "lastModified": 1796786863,
-        "narHash": "sha256-K3u/1YaZbYwqfiaxkXly9s1EsStMCZSDPfMrr9pvrXw=",
+        "lastModified": 1796882572,
+        "narHash": "sha256-6A4/1AmswjhrfnryU1SUL5agwl+81cdx1i4wJskUY2U=",
         "owner": "fedibtc",
         "repo": "manifold",
-        "rev": "06b301baa82870dcf49b3918159364152bcbc723",
+        "rev": "9912789d0a6927ca544da9784b00ffa0833fead0",
         "type": "github"
       },
       "original": {
