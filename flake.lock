@@ -1950,11 +1950,11 @@
         "stability-pool": "stability-pool"
       },
       "locked": {
-        "lastModified": 1796882572,
-        "narHash": "sha256-6A4/1AmswjhrfnryU1SUL5agwl+81cdx1i4wJskUY2U=",
+        "lastModified": 1796998968,
+        "narHash": "sha256-uQdlkyCjSGRaB0QQQERHytADVOYnfA8J2+1p5mHZJmU=",
         "owner": "fedibtc",
         "repo": "manifold",
-        "rev": "9912789d0a6927ca544da9784b00ffa0833fead0",
+        "rev": "3993e22769f1ecf46d5fd3f7673457ce05770a3f",
         "type": "github"
       },
       "original": {
