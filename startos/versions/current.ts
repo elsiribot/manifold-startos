@@ -1,7 +1,7 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.1.0:2026121917',
+  version: '0.1.0:2026122020',
   releaseNotes: {
     en_US:
       'Fixes the service container failing to start: the nix-built image ' +
